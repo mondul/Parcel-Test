@@ -20,7 +20,7 @@
     "parcel": "^2.16.4",
     "parcel-reporter-static-files-copy": "^1.5.3",
     "parcel-resolver-ignore": "^2.2.1",
-    "rimraf": "^6.1.4"
+    "rimraf": "^6.1.7"
   },
   "alias": {
     "preact/jsx-dev-runtime": "preact/jsx-runtime"
